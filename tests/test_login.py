@@ -22,6 +22,7 @@ try:
     assert dashboard_text == "Dashboard", (
         f"Expected heading 'Dashboard', but found '{dashboard_text}'"
     )
+
 finally:
     #done 
     driver.quit()

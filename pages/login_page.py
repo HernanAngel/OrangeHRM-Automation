@@ -9,6 +9,7 @@ class LoginPage:
         self.username_field = (By.NAME, "username")
         self.password_field = (By.NAME, "password")
         self.login_button = (By.TAG_NAME, "button")
+        self.error_message_locator = (By.CSS_SELECTOR, "p.oxd-alert-content-text")
         
 
     def enter_username(self, username):
@@ -22,3 +23,7 @@ class LoginPage:
     def click_login(self):
         login_button_element = self.wait.until(EC.element_to_be_clickable(self.login_button))
         login_button_element.click()
+
+    def get_error_message(self):
+        error_message_element = self.wait.until(EC.visibility_of_element_located(self.error_message_locator))
+        return error_message_element.text
