@@ -27,3 +27,7 @@ geckodriver.exe
 # Operating system files
 .DS_Store
 Thumbs.db
+
+#pytest
+.pytest_cache/
+__pycache__/
